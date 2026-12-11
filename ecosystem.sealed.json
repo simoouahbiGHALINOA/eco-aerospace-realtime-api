@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-aerospace-realtime-api",
+  "iv": "J2gzMCtWMH5HrERQ",
+  "authTag": "8AlhdePzL5kdXJt-0kbgmQ",
+  "ciphertext": "F-2fXupxIBnqOpcC5BDvdXcpBhDWGYDIzoJNQL1HalYMpd6D3Z1e77QfGfdiyxXbnek70ogF6pF7WmFl1FoCQ-N2LiU4JBUyMEgdxgyB9u_fR-J_ETBPPyfhnLmgvORzASAm79HtKS_9JUyzGpiMPHz8yBjWpvFLP1sDPtKYlwOktTPMjbxMsVCIqhmYEqzJrzD5KoZLxnlmH3sXVqSrdXPnKlEsrUpZAKJ3slA-RTIGNttxk28yABLsru6J4V40fhEDMzIHBTrhPEWa4vX0a-s-ps6xnWvT7BCi8d27anKu5FNq54tcOh9gDfKwWoncK37uEaEfdI7LnPYGK_HslWi3j9VCsIug5CMsJ5fBZlzszSJ6wybE66s1xXAXJ74DMTFmyup5jsK1ZDD-GSS7Wa8Z4qTI5TUN3JNjHtF233o21ZnKeA3lTlaCHyU9yNP3Owm94m-OjpJn8FfUnYyCHQc6Sgvp6geHr1n6hf_BnSdIrhq9_9JO8-u0UlAVDuogtVNFJtmzQM7274zWKWXzbGrx9UQQ7MqIKhgsvJ-TC01PkZprXTpHD-epO2JTun4vYefwx86W0OHz6GlzjCBlZKnE8KmtCqrjEpuufPWgDSBaxYVKKEGlOnZGHtAnll7vd_PRAyX8bt0b6EoYwXwtIPWwNVfmM8iHTi8hEycrIv1t3-8qfjWuRUamJBxMOwc7XhAUT26YjKULhpqf0XREGqCDyYc9m15KsO3Zf9mEDIVwmQpYmP6YqzwZj6HoM4ly3sirYg",
+  "encryptedAt": "2026-12-11T04:56:30.374Z"
+}
